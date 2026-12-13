@@ -74,7 +74,7 @@ footer{font-size:13px;color:#557262;line-height:1.6;margin-top:18px}
    function step(now){
      const t=Math.min(1,(now-t0)/duration), eased=1-Math.pow(1-t,4);
      angle=start+(end-start)*eased;
-    rotor.setAttribute ('transform','rotate('+angle+'450 450');
+    rotor.setAttribute ('transform','rotate('+angle+'450. 450');
      if(t<1)requestAnimationFrame(step);
      else{angle=end;busy=false;btn.disabled=false;result.textContent='🎉 Chúc mừng! Bạn nhận được: '+prizes[win];}
    }
